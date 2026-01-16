@@ -79,8 +79,8 @@ function InvitationContent() {
       </div>
   
       <p className="mb-10 text-stone-500 italic font-light text-sm">
-        "And among His signs is that He created for you mates <br/> 
-        from among yourselves..."
+        &#34;And among His signs is that He created for you mates <br/> 
+        from among yourselves...&#34;
       </p>
   
       <Link 
